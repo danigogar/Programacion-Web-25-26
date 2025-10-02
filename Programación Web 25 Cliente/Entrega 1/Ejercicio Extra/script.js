@@ -55,10 +55,13 @@ btnDescargar.addEventListener("click", async () => {
     const data = await response.json();
     const primerosDiez = data.slice(0, 10);
 
-    lista.innerHTML = ""; // limpiar antes de cargar
+    // Opción de limpiar la lista antes de descargar toda las tareas
+    // lista.innerHTML = "";
+
     primerosDiez.forEach(item => {
       crearTarea(item.title, item.completed);
     });
+    
   } catch (error) {
     console.error("Error al descargar:", error);
   }

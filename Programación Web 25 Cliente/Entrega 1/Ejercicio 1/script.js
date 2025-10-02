@@ -16,7 +16,7 @@ function addTask() {
   
   li.appendChild(span);
 
-/* 
+
   // Botón Completar
   const completeBtn = document.createElement("button");
   completeBtn.textContent = "Completar";
@@ -35,7 +35,7 @@ function addTask() {
   // Añado botones
   li.appendChild(completeBtn);
   li.appendChild(deleteBtn);
-*/
+  
   document.getElementById("taskList").appendChild(li);
 
   input.value = "";
