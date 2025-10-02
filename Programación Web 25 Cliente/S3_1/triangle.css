@@ -1,0 +1,30 @@
+*{
+    text-align: center;
+    color: blue;
+}
+
+body {
+    background-color: lightcyan;
+}
+
+
+input{
+
+    background-color: rgb(255, 212, 247);
+    color: blue;
+
+}
+
+
+label{
+
+    color: darkblue;
+
+}
+
+h1{
+
+    color: darkblue;
+    text-align: center;
+
+}
